@@ -4,7 +4,7 @@ Our docs are currently all located in the [doc/](https://github.com/FreeRCT/Free
 
 Other than that, have some links:
 
-* Main portal - http://freerct.org
+* Main portal - [_freerct.org_ doesn't point to anything useful anymore]
 
 * DevBlog - http://freerct.blogspot.co.uk
 * IRC - #freerct on irc.oftc.net ([Webchat](http://webchat.oftc.net/?channels=#freerct))
