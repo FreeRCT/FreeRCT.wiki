@@ -1,6 +1,8 @@
 Welcome!
 
-Our docs are currently all located in the [doc/](https://github.com/FreeRCT/FreeRCT/tree/master/doc) folder of the repo, so take a look there for information!
+Detailed end-user documentation is available on our [website](https://freerct.github.io/FreeRCT/).
+
+Our developer documentation is currently located in the [developer_documentation/](https://github.com/FreeRCT/FreeRCT/tree/master/developer_documentation) folder of the repo, so take a look there for information!
 
 Other than that, have some links:
 
