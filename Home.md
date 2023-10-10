@@ -7,7 +7,9 @@ Our developer documentation is currently located in the [developer_documentation
 Other than that, have some links:
 
 * Main portal - https://freerct.net
+* Translating - https://translate.codeberg.org/projects/freerct/freerct/
 
+* Mastodon - https://floss.social/@FreeRCT
 * DevBlog - http://freerct.blogspot.co.uk
 * IRC - #freerct on irc.oftc.net ([Webchat](http://webchat.oftc.net/?channels=#freerct))
 * Facebook - http://www.facebook.com/freerct
